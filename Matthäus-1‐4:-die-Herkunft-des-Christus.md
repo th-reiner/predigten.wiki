@@ -11,7 +11,7 @@ Matthäus startet sein Evangelium und knüpft dabei an den Prophetien aus dem Al
     
     b) [Matthäus 1,18-25 Botschaft an Josef](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-1,18%E2%80%9025-Botschaft-an-Josef)
 
-2. Matthäus 2,1-12: Der König aus Bethelem
+2. [Matthäus 2,1-12: Der König aus Bethelem](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-2,1%E2%80%9012:-Der-K%C3%B6nig-aus-Bethelem)
 
 3. Matthäus 2,13-23: Der Flüchtling aus Ägypten
 
