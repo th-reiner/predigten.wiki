@@ -1,13 +1,3 @@
-# Gliederung
-
-1. Eingang
-2. Stammbaum
-    1. Sohn Abrahams
-    2. Sohn Davids
-    3. Babylonische Gefangenschaft
-3. Erklärung
-
-
 # Kontext
 
 Matthäus schrieb sein Evangelium, um in erster Linie Juden aufzuzeigen, dass in Jesus von Nazareth die Verheissungen des Alten Testamentes in Erfüllung gingen.  Darum stellt er Christus, den Messias, als den Nachkommen Davids vor, der für immer auf dem Thron sitzen und über die ganze Erde regieren wird. Es ist dieser Gedanke, der den einleitenden Abschnitt des Evangeliums prägt.
