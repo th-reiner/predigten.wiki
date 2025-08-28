@@ -9,7 +9,7 @@ Matthäus startet sein Evangelium und knüpft dabei an den Prophetien aus dem Al
 
     a) [Matthäus 1,1-17 Der Sohn Abrahams und Davids](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-1,1%E2%80%9017:-Der-Sohn-Abrahams-und-Davids)
     
-    b) Matthäus 1,18-25 Botschaft an Josef
+    b) [Matthäus 1,18-25 Botschaft an Josef](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-1,18%E2%80%9025-Botschaft-an-Josef)
 
 2. Matthäus 2,1-12: Der König aus Bethelem
 
