@@ -7,7 +7,7 @@ Matthäus startet sein Evangelium und knüpft dabei an den Prophetien aus dem Al
 
 1. Matthäus 1: Abstammung des Christus
 
-    a) Matthäus 1,1-17 Der Sohn Abrahams und Davids
+    a) [Matthäus 1,1-17 Der Sohn Abrahams und Davids](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-1,1%E2%80%9017:-Der-Sohn-Abrahams-und-Davids)
     
     b) Matthäus 1,18-25 Botschaft an Josef
 
