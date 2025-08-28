@@ -1,3 +1,5 @@
+Exegese zur [Predigt zu Mt 1,1-17](https://github.com/th-reiner/predigten/blob/main/40-Mat-01.md)
+
 # Kontext
 
 Matthäus schrieb sein Evangelium, um in erster Linie Juden aufzuzeigen, dass in Jesus von Nazareth die Verheissungen des Alten Testamentes in Erfüllung gingen.  Darum stellt er Christus, den Messias, als den Nachkommen Davids vor, der für immer auf dem Thron sitzen und über die ganze Erde regieren wird. Es ist dieser Gedanke, der den einleitenden Abschnitt des Evangeliums prägt.
