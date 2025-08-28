@@ -50,7 +50,7 @@ Mehrmahls wird davon berichtet, dass Jesus den Ort seiner Wirksamkeit absichtlic
 
 Unter Berücksichtigung dieser Merkmale kann das Evangelium folgendermassen gegliedert werden.
 
-1. Matthäus 1-4 Einleitung: Die Herkunft des Christus
+1. [Matthäus 1-4: Die Herkunft des Christus](https://github.com/th-reiner/predigten/wiki/Matth%C3%A4us-1%E2%80%904:-die-Herkunft-des-Christus)
 2. Matthäus 5,1-16,20 Die Botschaft von der Busse
 3. Matthäus 16,21-25,46 Die Botschaft vom Heil
 4. Matthäus 26-28 Schluss: Das Heilswerk des Christus
